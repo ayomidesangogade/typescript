@@ -1,0 +1,9 @@
+let name: string = "Ayomide";
+let age: number = 12;
+let work: number | string = 12;
+let isTrue: boolean = false;
+let requestStatus: "pending" | "approved" | "confirmed" = "pending";
+let arr: (number | string)[] = [1, "win", 2];
+let car: {brand: string; year: number; colour: string} = {brand: "Toyota", year: 1212, colour: "blue"};
+let walk: {side: string} = {side: "left"};
+let arr2: ({brand: string; year: number; colour: string} | {side: string})[] = [car, walk];
