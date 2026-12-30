@@ -91,3 +91,63 @@ function sum(message: string, ...numbers: number[]): string {
 
 let result = sum("The total is : ", 1,2,3,4,5);
 console.log(result);
+
+function createStudent(student: { id: number; name: string; email: string }): void {
+    console.log(`Welcome to the course ${student.name.toUpperCase()}!!!`);
+}
+
+const newStudent = {
+    id: 5,
+    name: "anna",
+    email: "anna@gmail.com"
+};
+
+createStudent(newStudent);
+createStudent({ id:1, name: "bob", email: "bob@gmail.com" });
+
+type User = { 
+    id: number; 
+    name: string; 
+    isActive: boolean 
+};
+
+const john: User = {
+    id: 1,
+    name: "john",
+    isActive: true
+};
+const susan: User = {
+    id: 1,
+    name: "susan",
+    isActive: false
+};
+
+function createUser(user: User): void {
+    console.log(`Hello there ${user.name.toUpperCase()} !!!`);
+}
+
+createUser(susan);
+
+type Book = {
+    id: number;
+    name: string;
+    price: number;
+};
+type DiscountedBook = Book & { discount: number };
+
+const book1: Book = {
+    id: 1,
+    name: "how to cook a dragon",
+    price: 15
+};
+const book2: Book  = {
+    id: 2,
+    name: "the secret life of unicorns",
+    price: 15
+};
+const discountedBook: DiscountedBook = {
+    id: 3,
+    name: "Gnomes vs. Goblins: The Ultimate Guide",
+    price: 15,
+    discount: 0.15
+};

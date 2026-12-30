@@ -5,6 +5,8 @@ import heroImg from './assets/hero.png'
 import { setupCounter } from './counter.ts'
 import "./tutorial.ts"
 import "./challenge.ts"
+import "./interface.ts"
+import "./challenge2.ts"
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <section id="center">
